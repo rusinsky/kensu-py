@@ -7,7 +7,7 @@ twine >= 3.4.1
 wheel
 
 # api
-urllib3 >= 1.15.1
+urllib3 >= 2.6.3
 requests
 certifi >= 14.05.14
 datetime
