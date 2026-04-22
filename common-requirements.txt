@@ -9,7 +9,7 @@ wheel
 # api
 urllib3 >= 1.15.1
 requests
-certifi >= 14.05.14
+certifi >= 2026.2.25
 datetime
 python_dateutil >= 2.5.3
 six >= 1.10
